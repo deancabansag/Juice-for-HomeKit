@@ -1,0 +1,17 @@
+# Privacy Policy
+
+Juice for HomeKit reads accessory information from homes you authorize through Apple's HomeKit framework. It uses battery percentage, low-battery status, charging status, reachability, names, rooms, and device metadata to display your accessories and generate local battery alerts.
+
+The app does not operate an analytics service, show advertisements, or send HomeKit information to the developer. HomeKit communication is handled by Apple's framework and your home accessories.
+
+The app stores preferences, the selected home's identifier, last successful battery readings and timestamps, the time each unreachable accessory was first seen offline, and notification cooldown timestamps in its local app storage. These records let the app distinguish unavailable readings from measured battery levels and avoid repeated alerts. Replacement dates you log are stored locally by home and accessory. You can delete individual dates in the accessory details. Removing the app removes its local storage, subject to Apple's device backup and restore behavior.
+
+The app stores hourly battery percentage samples locally in SwiftData and prunes samples older than 366 days on refresh. Battery types, quantities, spare battery counts, icons, favorites, thresholds and snooze settings are saved locally. The app shares the selected home name, accessory names, identifiers, status, levels and check time with its widget through an Apple App Group and with the paired Apple Watch through WatchConnectivity. These displays may retain a previous snapshot until the next update. Widget content may appear on the Lock Screen. Sharing a shopping list or returning it to Shortcuts makes the selected battery quantities and types available to the destination you choose. Exporting history creates a file of accessory names, rooms, home names, readings and replacement dates, and sends it only to the destination you choose.
+
+Notifications are optional and delivered through Apple's notification system. They cover low and critical batteries, accessories that have been offline, batteries expected to run out soon, and an optional weekly summary. Notification text can include accessory names, home names, battery readings and battery types to buy. You can control delivery and lock-screen previews in iOS Settings.
+
+The optional Juice Pro purchase is processed through Apple's App Store. The developer does not receive your payment card details. Opening the app's website, privacy-policy link, or email support uses the corresponding external service and its privacy practices. Information you choose to send to support is provided voluntarily.
+
+You can revoke HomeKit access and notification permission in iOS Settings.
+
+For privacy questions, contact support@juiceforhomekit.app.

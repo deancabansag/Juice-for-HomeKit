@@ -1,0 +1,43 @@
+# Help
+
+## An accessory is missing
+
+Juice lists accessories that report a battery level or a low-battery status to Apple Home. Mains-powered devices, and battery devices that do not share their battery state with Apple Home, are not shown. Check that the accessory appears in the Home app and that Juice has Home access in Settings → Privacy & Security → HomeKit.
+
+## An accessory shows "Offline" or "Last known"
+
+Juice could not reach the accessory on the last check. It keeps showing the last successful reading and labels it, and it never treats an offline accessory as 0%. Accessories often show as offline when your iPhone is away from home and no home hub (Apple TV or HomePod) is set up.
+
+## I am not getting alerts
+
+1. Open Juice → Settings and check that the alert you want is turned on.
+2. Check that System Permission says "Allowed". If it says "Disabled in Settings", tap **Open Notification Settings**.
+3. Keep Background App Refresh on for Juice in iOS Settings.
+
+iOS decides when apps may refresh in the background, so alerts can arrive late. Juice is not continuous monitoring and cannot guarantee a warning before a device stops working. Opening the app always refreshes the readings.
+
+## When do offline alerts arrive?
+
+After an accessory has been unreachable for a day, once per outage. If more than half of a home is unreachable, the cause is likely your network or home hub, so Juice stays quiet for that home.
+
+## There is no time left estimate
+
+Estimates need about a week of readings from the accessory, with a measurable drop in that time. They start again after a recharge, a logged replacement or a long gap in readings. Treat them as a rough guide.
+
+## The widget or Watch app looks out of date
+
+Widgets and the Watch app show the latest snapshot from the iPhone app, and iOS controls how often they update. Open Juice on your iPhone to refresh them, and check the timestamp.
+
+## Juice Pro
+
+- Juice Pro is a one-time purchase tied to your Apple Account. There is no subscription.
+- To restore it on a new device, open Juice → Settings → **Restore Purchases**.
+- Refunds are handled by Apple at [reportaproblem.apple.com](https://reportaproblem.apple.com).
+
+## Reporting a bug
+
+[Open an issue](../../issues/new/choose) and include your iOS version, the app version from Settings → About, and the accessory brand and model if the problem is with one device. Please do not post screenshots that show your home's name or address.
+
+## Contact
+
+support@juiceforhomekit.app

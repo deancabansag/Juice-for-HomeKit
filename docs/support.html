@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help · Juice for HomeKit</title>
+<meta name="description" content="Juice shows the battery level of every Apple Home accessory in one place.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="name" href="index.html">Juice for HomeKit</a>
+<nav><a href="index.html">Home</a><a href="whats-new.html">What's New</a><a href="support.html" aria-current="page">Help</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main class="page">
+<h1>Help</h1>
+<h2>An accessory is missing</h2>
+<p>Juice lists accessories that report a battery level or a low-battery status to Apple Home. Mains-powered devices, and battery devices that do not share their battery state with Apple Home, are not shown. Check that the accessory appears in the Home app and that Juice has Home access in Settings → Privacy &amp; Security → HomeKit.</p>
+<h2>An accessory shows "Offline" or "Last known"</h2>
+<p>Juice could not reach the accessory on the last check. It keeps showing the last successful reading and labels it, and it never treats an offline accessory as 0%. Accessories often show as offline when your iPhone is away from home and no home hub (Apple TV or HomePod) is set up.</p>
+<h2>I am not getting alerts</h2>
+<ol><li>Open Juice → Settings and check that the alert you want is turned on.</li><li>Check that System Permission says "Allowed". If it says "Disabled in Settings", tap <strong>Open Notification Settings</strong>.</li><li>Keep Background App Refresh on for Juice in iOS Settings.</li></ol>
+<p>iOS decides when apps may refresh in the background, so alerts can arrive late. Juice is not continuous monitoring and cannot guarantee a warning before a device stops working. Opening the app always refreshes the readings.</p>
+<h2>When do offline alerts arrive?</h2>
+<p>After an accessory has been unreachable for a day, once per outage. If more than half of a home is unreachable, the cause is likely your network or home hub, so Juice stays quiet for that home.</p>
+<h2>There is no time left estimate</h2>
+<p>Estimates need about a week of readings from the accessory, with a measurable drop in that time. They start again after a recharge, a logged replacement or a long gap in readings. Treat them as a rough guide.</p>
+<h2>The widget or Watch app looks out of date</h2>
+<p>Widgets and the Watch app show the latest snapshot from the iPhone app, and iOS controls how often they update. Open Juice on your iPhone to refresh them, and check the timestamp.</p>
+<h2>Juice Pro</h2>
+<ul><li>Juice Pro is a one-time purchase tied to your Apple Account. There is no subscription.</li><li>To restore it on a new device, open Juice → Settings → <strong>Restore Purchases</strong>.</li><li>Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li></ul>
+<h2>Reporting a bug</h2>
+<p><a href="https://github.com/deancabansag/Juice-for-HomeKit/issues/new/choose">Open an issue</a> and include your iOS version, the app version from Settings → About, and the accessory brand and model if the problem is with one device. Please do not post screenshots that show your home's name or address.</p>
+<h2>Contact</h2>
+<p><a href="mailto:support@juiceforhomekit.app">support@juiceforhomekit.app</a></p>
+</main>
+<footer>
+<p>© 2026 Juice for HomeKit. All rights reserved. Apple, Apple Home, HomeKit, iPhone, iPad and Apple Watch are trademarks of Apple Inc. Juice is not affiliated with or endorsed by Apple.</p>
+</footer>
+</body>
+</html>
