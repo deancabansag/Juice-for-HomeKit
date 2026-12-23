@@ -6,7 +6,7 @@ The first version of Juice for HomeKit.
 
 - Battery dashboard for every Apple Home accessory, in List, Compact and Grid layouts
 - Search, filters and support for multiple homes
-- Low and critical battery alerts, offline alerts, replace reminders and an optional weekly summary
+- Low and critical battery alerts, offline alerts, replace reminders (optionally added to Apple's Reminders app) and an optional weekly summary
 - Time left estimates and running-out-soon alerts
 - Battery history charts and CSV export
 - Shopping list and battery lifespan

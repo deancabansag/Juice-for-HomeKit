@@ -36,6 +36,8 @@ Touch and hold the widget, tap **Edit Widget**, then choose All Accessories, Nee
 
 Some accessories only report "low". Open the accessory in Juice, set **Replace Reminder** to a number of months, and log a replacement. Juice reminds you that long after the last logged replacement.
 
+To see these in Apple's Reminders app too, turn on **Add to Reminders** in Juice's Settings. iOS asks for full access to Reminders because it has no narrower option; Juice only adds and updates its own entries, and removes them when you turn the switch off.
+
 ## The widget or Watch app looks out of date
 
 Widgets and the Watch app show the latest snapshot from the iPhone app, and iOS controls how often they update. Open Juice on your iPhone to refresh them, and check the timestamp.

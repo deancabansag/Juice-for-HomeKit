@@ -10,8 +10,10 @@ The app stores hourly battery percentage samples locally in SwiftData and prunes
 
 Notifications are optional and delivered through Apple's notification system. They cover low and critical batteries, accessories that have been offline, batteries expected to run out soon, and an optional weekly summary. Notification text can include accessory names, home names, battery readings and battery types to buy. You can control delivery and lock-screen previews in iOS Settings.
 
+Juice uses the Reminders app only if you turn on **Add to Reminders** in Settings. It then adds one reminder for each accessory that has a replace reminder, containing the accessory name, home name, battery type and due date. iOS only offers apps full access to Reminders; Juice does not read, store or send your other reminders, and it changes only the ones it created. Reminders follows your own iCloud settings, so these entries sync to your other devices if you use iCloud for Reminders. Turning the switch off removes the reminders Juice added.
+
 The optional Juice Pro purchase is processed through Apple's App Store. The developer does not receive your payment card details. Opening the app's website, privacy-policy link, or email support uses the corresponding external service and its privacy practices. Information you choose to send to support is provided voluntarily.
 
-You can revoke HomeKit access and notification permission in iOS Settings.
+You can revoke HomeKit access, notification permission and Reminders access in iOS Settings.
 
 For privacy questions, contact support@juiceforhomekit.app.
