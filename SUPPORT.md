@@ -28,6 +28,8 @@ Estimates need about a week of readings from the accessory, with a measurable dr
 
 The list counts only low accessories whose battery type is set. Open Insights → **Battery Types** and choose a type for each model; accessories of the same model are set together. If the list says your spares cover everything, the batteries you recorded under Spare batteries are enough.
 
+When there is something to buy, **Add to Reminders** puts the list in Apple's Reminders app, one reminder per battery type. Tap it again after the list changes and Juice updates those reminders instead of adding more.
+
 ## Choosing what a widget shows
 
 Touch and hold the widget, tap **Edit Widget**, then choose All Accessories, Needs Attention or Favorites, and optionally one room. Widgets show the home selected in Juice.
