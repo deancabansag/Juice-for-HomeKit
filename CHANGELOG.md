@@ -11,4 +11,5 @@ The first version of Juice for HomeKit.
 - Battery history charts and CSV export
 - Shopping list and battery lifespan
 - Home Screen and Lock Screen widgets that can show a room or your favorites, Apple Watch app and Shortcuts
+- Back up your settings to a file and restore them on a new iPhone
 - Juice Pro, an optional one-time purchase

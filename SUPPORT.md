@@ -38,6 +38,12 @@ Some accessories only report "low". Open the accessory in Juice, set **Replace R
 
 To see these in Apple's Reminders app too, turn on **Add to Reminders** in Juice's Settings. iOS asks for full access to Reminders because it has no narrower option; Juice only adds and updates its own entries, and removes them when you turn the switch off.
 
+## Moving to a new iPhone, or reinstalling Juice
+
+Your battery types, alert levels, replace reminders, logged replacements and spare batteries are stored on the iPhone, so save them first: in Juice's Settings tap **Back Up Settings** and keep the file in iCloud Drive. On the new iPhone, once Juice shows your accessories, tap **Restore from Backup** and choose the file.
+
+Juice finds each accessory by its name, room and home. If it reports that some were not found, check that they are in Apple Home with the same names and restore again. Battery history is not part of the backup, and Juice Pro comes back with **Restore Purchases**.
+
 ## The widget or Watch app looks out of date
 
 Widgets and the Watch app show the latest snapshot from the iPhone app, and iOS controls how often they update. Open Juice on your iPhone to refresh them, and check the timestamp.

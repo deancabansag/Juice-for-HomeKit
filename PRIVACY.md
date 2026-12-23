@@ -14,6 +14,8 @@ Juice uses the Reminders app only if you turn on **Add to Reminders** in Setting
 
 The optional Juice Pro purchase is processed through Apple's App Store. The developer does not receive your payment card details. Opening the app's website, privacy-policy link, or email support uses the corresponding external service and its privacy practices. Information you choose to send to support is provided voluntarily.
 
+**Back Up Settings** writes a file to the place you choose in Files, such as iCloud Drive. The file contains accessory, room and home names with the battery types, alert levels, replace reminders, logged replacement dates, spare battery counts and alert switches you set. It is not sent to the developer; where it is stored and who can open it is up to you.
+
 You can revoke HomeKit access, notification permission and Reminders access in iOS Settings.
 
 For privacy questions, contact support@juiceforhomekit.app.
