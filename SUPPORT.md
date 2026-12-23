@@ -24,6 +24,10 @@ After an accessory has been unreachable for a day, once per outage. If more than
 
 Estimates need about a week of readings from the accessory, with a measurable drop in that time. They start again after a recharge, a logged replacement or a long gap in readings. Treat them as a rough guide.
 
+## The shopping list is empty
+
+The list counts only low accessories whose battery type is set. Open Insights → **Battery Types** and choose a type for each model; accessories of the same model are set together. If the list says your spares cover everything, the batteries you recorded under Spare batteries are enough.
+
 ## The widget or Watch app looks out of date
 
 Widgets and the Watch app show the latest snapshot from the iPhone app, and iOS controls how often they update. Open Juice on your iPhone to refresh them, and check the timestamp.
