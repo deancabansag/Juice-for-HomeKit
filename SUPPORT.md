@@ -28,6 +28,14 @@ Estimates need about a week of readings from the accessory, with a measurable dr
 
 The list counts only low accessories whose battery type is set. Open Insights → **Battery Types** and choose a type for each model; accessories of the same model are set together. If the list says your spares cover everything, the batteries you recorded under Spare batteries are enough.
 
+## Choosing what a widget shows
+
+Touch and hold the widget, tap **Edit Widget**, then choose All Accessories, Needs Attention or Favorites, and optionally one room. Widgets show the home selected in Juice.
+
+## Reminders for accessories with no percentage
+
+Some accessories only report "low". Open the accessory in Juice, set **Replace Reminder** to a number of months, and log a replacement. Juice reminds you that long after the last logged replacement.
+
 ## The widget or Watch app looks out of date
 
 Widgets and the Watch app show the latest snapshot from the iPhone app, and iOS controls how often they update. Open Juice on your iPhone to refresh them, and check the timestamp.
