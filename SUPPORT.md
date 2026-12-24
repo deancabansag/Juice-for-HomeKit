@@ -40,6 +40,20 @@ Some accessories only report "low". Open the accessory in Juice, set **Replace R
 
 To see these in Apple's Reminders app too, turn on **Add to Reminders** in Juice's Settings. iOS asks for full access to Reminders because it has no narrower option; Juice only adds and updates its own entries, and removes them when you turn the switch off.
 
+## Checking batteries before a trip
+
+In Juice's Settings, open **Trip Check**, turn on **Planning a Trip** and pick the days you leave and come back. Juice lists the accessories whose batteries are low now, are estimated to run out, or are due by their replace reminder before you return. It also sends a notification 3 days before you leave, at 9 in the morning. Estimated run-out days need Juice Pro.
+
+**Routine Check**, in the same place, sends a notification every 1, 3 or 6 months to look over all your batteries.
+
+## What batteries cost you
+
+With Juice Pro, **Monthly Summary** in Insights shows how many replacements you logged each month and how many batteries they used. Enter what one battery of each type costs and it shows a cost for each month. Batteries are counted from the type and quantity each accessory has now, so changing an accessory's battery type changes past months too.
+
+## Asking Siri
+
+With Juice Pro you can ask Siri about one accessory, for example "What's the battery on Front Door Lock in Juice for HomeKit" or "When did I last replace the batteries in Front Door Lock in Juice for HomeKit". The second answer comes from the replacements you logged in Juice.
+
 ## Moving to a new iPhone, or reinstalling Juice
 
 Your battery types, alert levels, replace reminders, logged replacements and spare batteries are stored on the iPhone, so save them first: in Juice's Settings tap **Back Up Settings** and keep the file in iCloud Drive. On the new iPhone, once Juice shows your accessories, tap **Restore from Backup** and choose the file.

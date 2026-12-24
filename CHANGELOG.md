@@ -11,6 +11,9 @@ The first version of Juice for HomeKit.
 - Battery history charts and CSV export
 - Shopping list you can send to Apple's Reminders app, and battery lifespan
 - A Coming up list of which batteries need attention next
+- A monthly summary of replacements, batteries used and, if you enter prices, what they cost
+- A routine battery check every few months, and a trip check that warns you before you leave about batteries that may not last until you are back
+- Ask Siri for one accessory's battery level or when you last replaced its batteries
 - Home Screen and Lock Screen widgets that can show a room or your favorites, Apple Watch app and Shortcuts
 - Back up your settings to a file and restore them on a new iPhone
 - Juice Pro, an optional one-time purchase
