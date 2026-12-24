@@ -7,9 +7,10 @@ This repository is the public home for Juice: release notes, the privacy policy,
 > **Status:** Juice is in development and is not on the App Store yet.
 
 <p>
-  <img src="docs/screenshots/dashboard.png" width="250" alt="The Juice dashboard listing accessories that need attention">
-  <img src="docs/screenshots/detail.png" width="250" alt="An accessory's battery level, estimated time left and history chart">
-  <img src="docs/screenshots/insights.png" width="250" alt="The Insights tab with the shopping list, spare batteries and time left estimates">
+  <img src="docs/screenshots/dashboard.png" width="200" alt="The Juice dashboard listing accessories that need attention">
+  <img src="docs/screenshots/detail.png" width="200" alt="An accessory's battery level, estimated time left and history chart">
+  <img src="docs/screenshots/insights.png" width="200" alt="The Insights tab with the shopping list and spare batteries">
+  <img src="docs/screenshots/coming-up.png" width="200" alt="The Coming up list of which batteries need attention next">
 </p>
 
 Screenshots show sample data.
